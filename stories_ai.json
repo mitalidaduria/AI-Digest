@@ -1,0 +1,226 @@
+[
+  {
+    "title": "Signing data structures the wrong way",
+    "url": "https://blog.foks.pub/posts/domain-separation-in-idl/",
+    "score": "27",
+    "date": "2026-04-02 01:22",
+    "summary": "A deep dive into common mistakes developers make when cryptographically signing data structures.",
+    "tag": "Security"
+  },
+  {
+    "title": "EmDash \u00e2\u20ac\u201c a spiritual successor to WordPress that solves plugin security",
+    "url": "https://blog.cloudflare.com/emdash-wordpress/",
+    "score": "356",
+    "date": "2026-04-01 21:44",
+    "summary": "EmDash is a new CMS that aims to replace WordPress by solving its long-standing plugin security vulnerabilities.",
+    "tag": "Dev"
+  },
+  {
+    "title": "Show HN: Git bayesect \u00e2\u20ac\u201c Bayesian Git bisection for non-deterministic bugs",
+    "url": "https://github.com/hauntsaninja/git_bayesect",
+    "score": "73",
+    "date": "2026-03-29 02:02",
+    "summary": "A tool that uses Bayesian statistics to find the commit that introduced a bug even when the bug appears non-deterministically.",
+    "tag": "Dev"
+  },
+  {
+    "title": "TurboQuant KV Compression and SSD Expert Streaming for M5 Pro and IOS",
+    "url": "https://github.com/SharpAI/SwiftLM",
+    "score": "69",
+    "date": "2026-04-01 23:36",
+    "summary": "A new technique for compressing AI model key-value caches and streaming expert weights from SSD on Apple hardware.",
+    "tag": "AI"
+  },
+  {
+    "title": "AI for American-produced cement and concrete",
+    "url": "https://engineering.fb.com/2026/03/30/data-center-engineering/ai-for-american-produced-cement-and-concrete/",
+    "score": "101",
+    "date": "2026-04-01 22:47",
+    "summary": "Researchers are applying AI to optimize the production of cement and concrete in the United States.",
+    "tag": "AI"
+  },
+  {
+    "title": "StepFun 3.5 Flash is #1 cost-effective model for OpenClaw tasks (300 battles)",
+    "url": "https://app.uniclaw.ai/arena?tab=costEffectiveness&via=hn",
+    "score": "100",
+    "date": "2026-04-01 21:47",
+    "summary": "Benchmarks across 300 battles show StepFun 3.5 Flash leads competitors in cost-efficiency for agentic AI tasks.",
+    "tag": "AI"
+  },
+  {
+    "title": "An Introduction to Writing Systems and Unicode",
+    "url": "https://r12a.github.io/scripts/tutorial/part2",
+    "score": "38",
+    "date": "2026-03-29 23:13",
+    "summary": "A beginner-friendly explainer on how human writing systems work and how Unicode encodes them digitally.",
+    "tag": "Dev"
+  },
+  {
+    "title": "Windows 95 defenses against installers that overwrite a file with an older one",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20260324-00/?p=112159",
+    "score": "51",
+    "date": "2026-03-29 23:08",
+    "summary": "A look at the clever mechanisms Windows 95 used to prevent installers from accidentally downgrading system files.",
+    "tag": "Dev"
+  },
+  {
+    "title": "NASA Artemis II moon mission live launch broadcast",
+    "url": "https://plus.nasa.gov/scheduled-video/nasas-artemis-ii-crew-launches-to-the-moon-official-broadcast/",
+    "score": "248",
+    "date": "2026-04-01 22:41",
+    "summary": "NASA is broadcasting the live launch of Artemis II, the first crewed mission to fly around the Moon in over 50 years.",
+    "tag": "Science"
+  },
+  {
+    "title": "CERN levels up with new superconducting karts",
+    "url": "https://home.cern/news/news/engineering/cern-levels-new-superconducting-karts",
+    "score": "365",
+    "date": "2026-04-01 12:57",
+    "summary": "CERN has developed new superconducting magnet technology that significantly boosts particle accelerator performance.",
+    "tag": "Science"
+  },
+  {
+    "title": "Show HN: Zerobox \u00e2\u20ac\u201c Sandbox any command with file, network, credential controls",
+    "url": "https://github.com/afshinm/zerobox",
+    "score": "64",
+    "date": "2026-03-30 20:02",
+    "summary": "Zerobox is an open-source tool that lets you run any command in a sandbox with fine-grained control over file, network, and credential access.",
+    "tag": "Security"
+  },
+  {
+    "title": "Apple at 50",
+    "url": "https://www.apple.com/",
+    "score": "65",
+    "date": "2026-04-02 00:18",
+    "summary": "A retrospective on Apple's 50-year journey from a garage startup to one of the world's most valuable companies.",
+    "tag": "Business"
+  },
+  {
+    "title": "Show HN: Real-time dashboard for Claude Code agent teams",
+    "url": "https://github.com/simple10/agents-observe",
+    "score": "57",
+    "date": "2026-04-01 21:54",
+    "summary": "A developer built a real-time dashboard to monitor and coordinate multiple Claude Code AI agents working in parallel.",
+    "tag": "AI"
+  },
+  {
+    "title": "The AI Marketing BS Index",
+    "url": "https://bastian.rieck.me/blog/2026/bs/",
+    "score": "68",
+    "date": "2026-04-01 23:25",
+    "summary": "A satirical index that tracks and calls out exaggerated or misleading AI marketing claims from tech companies.",
+    "tag": "AI"
+  },
+  {
+    "title": "Claude wrote a full FreeBSD remote kernel RCE with root shell",
+    "url": "https://github.com/califio/publications/blob/main/MADBugs/CVE-2026-4747/write-up.md",
+    "score": "218",
+    "date": "2026-04-01 10:51",
+    "summary": "Anthropic's Claude AI independently wrote a working remote code execution exploit targeting the FreeBSD kernel.",
+    "tag": "Security"
+  },
+  {
+    "title": "Is BGP safe yet?",
+    "url": "https://isbgpsafeyet.com/",
+    "score": "214",
+    "date": "2026-04-01 18:40",
+    "summary": "An up-to-date look at whether internet routing protocol BGP has adopted modern security measures to prevent hijacking.",
+    "tag": "Security"
+  },
+  {
+    "title": "The OpenAI graveyard: All the deals and products that haven't happened",
+    "url": "https://www.forbes.com/sites/phoebeliu/2026/03/31/openai-graveyard-deals-and-products-havent-happened-openai/",
+    "score": "171",
+    "date": "2026-04-01 21:25",
+    "summary": "A running list of OpenAI's announced partnerships, products, and deals that were never delivered or quietly abandoned.",
+    "tag": "Business"
+  },
+  {
+    "title": "Wasmer (YC S19) Is Hiring \u00e2\u20ac\u201c Rust and DevRel Positions",
+    "url": "https://www.workatastartup.com/companies/wasmer",
+    "score": "1",
+    "date": "2026-04-01 17:30",
+    "summary": "WebAssembly runtime company Wasmer is hiring Rust engineers and a developer relations specialist.",
+    "tag": "Dev"
+  },
+  {
+    "title": "Show HN: Flight-Viz \u00e2\u20ac\u201c 10K flights on a 3D globe in 3.5MB of Rust+WASM",
+    "url": "https://flight-viz.com",
+    "score": "4",
+    "date": "2026-04-01 23:04",
+    "summary": "A developer built a stunning 3D globe visualizing 10,000 live flights using Rust compiled to WebAssembly in just 3.5MB.",
+    "tag": "Dev"
+  },
+  {
+    "title": "Random numbers, Persian code: A mysterious signal transfixes radio sleuths",
+    "url": "https://www.rferl.org/a/mystery-numbers-station-persian-signal-iran-war/33700659.html",
+    "score": "91",
+    "date": "2026-04-01 17:09",
+    "summary": "Amateur radio enthusiasts are captivated by a mysterious shortwave signal broadcasting random numbers in Persian.",
+    "tag": "Science"
+  },
+  {
+    "title": "Ada and Spark on ARM Cortex-M \u00e2\u20ac\u201c A Tutorial with Arduino and Nucleo Examples",
+    "url": "http://inspirel.com/articles/Ada_On_Cortex.html",
+    "score": "48",
+    "date": "2026-03-28 11:56",
+    "summary": "A hands-on tutorial for programming ARM microcontrollers using the Ada and SPARK languages with Arduino and Nucleo boards.",
+    "tag": "Dev"
+  },
+  {
+    "title": "Intuiting Pratt Parsing",
+    "url": "https://louis.co.nz/2026/03/26/pratt-parsing.html",
+    "score": "129",
+    "date": "2026-03-30 18:01",
+    "summary": "A clear visual explanation of Pratt parsing, a powerful technique for building expression parsers in programming languages.",
+    "tag": "Dev"
+  },
+  {
+    "title": "Ukrainian drone holds position for 6 weeks",
+    "url": "https://defenceleaders.com/news/ukrainian-combat-robot-holds-frontline-position-for-six-weeks-in-sign-of-growing-ugv-maturity/",
+    "score": "94",
+    "date": "2026-04-01 23:27",
+    "summary": "A Ukrainian military drone maintained a fixed surveillance position autonomously for six consecutive weeks.",
+    "tag": "Science"
+  },
+  {
+    "title": "Consider the Greenland Shark (2020)",
+    "url": "https://www.lrb.co.uk/the-paper/v42/n09/katherine-rundell/consider-the-greenland-shark",
+    "score": "74",
+    "date": "2026-03-27 13:09",
+    "summary": "A fascinating look at the Greenland Shark, one of the world's longest-living vertebrates that can survive for over 400 years.",
+    "tag": "Science"
+  },
+  {
+    "title": "SpaceX confidentially files to go public at $1.75T, reports say",
+    "url": "https://www.theguardian.com/technology/2026/apr/01/spacex-public-offering-stock-market",
+    "score": "19",
+    "date": "2026-04-02 00:49",
+    "summary": "SpaceX has reportedly filed confidential IPO paperwork valuing the company at a staggering 1.75 trillion dollars.",
+    "tag": "Business"
+  },
+  {
+    "title": "SpaceX files to go public",
+    "url": "https://www.nytimes.com/2026/04/01/technology/spacex-ipo-elon-musk.html",
+    "score": "68",
+    "date": "2026-04-01 23:19",
+    "summary": "SpaceX has officially begun the process of going public, marking a major milestone for the private space company.",
+    "tag": "Business"
+  },
+  {
+    "title": "Randomness on Apple Platforms (2024)",
+    "url": "https://blog.xoria.org/randomness-on-apple-platforms/",
+    "score": "47",
+    "date": "2026-03-27 20:11",
+    "summary": "An in-depth look at how Apple's operating systems generate cryptographically secure random numbers across all platforms.",
+    "tag": "Security"
+  },
+  {
+    "title": "Show HN: CLI to order groceries via reverse-engineered REWE API (Haskell)",
+    "url": "https://github.com/yannick-cw/korb",
+    "score": "183",
+    "date": "2026-03-30 12:15",
+    "summary": "A developer reverse-engineered the REWE supermarket API and built a Haskell command-line tool to order groceries from the terminal.",
+    "tag": "Dev"
+  }
+]
